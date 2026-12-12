@@ -8,9 +8,6 @@ Managers assign and track team tasks, employees update progress, and everyone ge
 
 ![Java](https://img.shields.io/badge/Java-11+-orange) ![Maven](https://img.shields.io/badge/build-Maven-blue) ![Swing](https://img.shields.io/badge/GUI-Swing-lightgrey)
 
-## Demo
-
-https://github.com/user-attachments/assets/6af3f749-4d5c-489e-8b5d-3bc72dd2d54d
 
 ## Features
 
